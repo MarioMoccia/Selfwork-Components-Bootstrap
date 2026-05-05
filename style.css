@@ -1,0 +1,50 @@
+h1 {
+    letter-spacing: 8px;
+    font-size: 60px;
+
+}
+
+header {
+    background-image: url(./media/Sfondo\ cinema.jpg);
+    no-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.navbar {
+    background-color: rgba(255, 0, 0, 0.29);
+    position: relative;
+    top: 100;
+    width: 100%;
+
+}
+
+
+ul {
+    list-style-type: none;
+}
+
+ul li {
+    padding: 10px;
+    letter-spacing: 4px;
+}
+
+#carouselExampleCaptions {
+    max-width: 600px;
+    margin: 15px auto;
+
+}
+
+.carousel-item img {
+    height: 900px;
+    object-fit: cover;
+}
+
+
+@media screen and (max-width: 670px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+
+}
